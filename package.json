@@ -1,0 +1,14 @@
+{
+  "name": "heroku-xhttp-relay",
+  "version": "1.0.0",
+  "description": "Heroku HTTP relay for your own upstream service",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
